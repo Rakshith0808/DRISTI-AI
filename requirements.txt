@@ -1,0 +1,5 @@
+# Keep versions minimal — Hugging Face will install compatible versions
+tensorflow
+numpy
+pillow
+gradio
